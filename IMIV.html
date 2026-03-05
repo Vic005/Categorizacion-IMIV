@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="IMIV.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="field-group">
+            <label for="tipo-proyecto">Tipo de Proyecto:</label>
+            <select id="tipo-proyecto">
+                <option value="">Seleccione una categoría</option>
+                <option value="residencial">Residencial</option>
+                <option value="cientifico">Científico</option>
+                <option value="cultural">Cultural</option>
+                <option value="comercial">Comercio</option>
+                <option value="deporte">Deporte</option>
+                <option value="esparcimiento">Esparcimiento</option>
+                <option value="salud">Salud</option>
+                <option value="educacion">Educación</option>
+                <option value="social">Clase Social</option>
+                <option value="industrial">Industrial y Logística</option>
+                <option value="servicios">Servicios</option>
+                <option value="infraestructura">Infraestructura</option>
+            </select>
+        </div>
+
+        <div class="field-group">
+            <label for="subtipo">Subcategoría:</label>
+            <select id="subtipo">
+                <option value="">Seleccione...</option>
+            </select>
+        </div>
+
+        <div id="campos" class="field-group"></div>
+
+        <button type="button" id="agregar-categoria-btn" style="display: none;">Agregar Categoría</button>
+        <h2>Categorías Agregadas</h2>
+        <table id="tabla-categorias" style="width:100%; border-collapse: collapse; margin-top: 10px;">
+        <thead>
+            <tr>
+            <th>#</th>
+            <th>Tipo</th>
+            <th>Subtipo</th>
+            <th>Detalles</th>
+            <th>Eliminar</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+        </table>
+
+        <!-- Botón debajo -->
+        <button id="calcular-btn" style="margin-top: 15px;">Calcular Tipo de IMIV</button> <button id="resetear-btn" style="margin-left: 10px;">Volver a Empezar</button>
+
+
+
+        
+        <div id="mensaje-categoria" style="margin-top: 10px; font-weight: bold; color: green;"></div>
+
+        <div id="resultado" class="resultado"></div>
+    </div>
+
+    <footer>
+        <p>© 2025 MHO Consultores. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="IMIV.js"></script>
+</body>
+</html>
